@@ -1,83 +1,7 @@
 {
-  "updated_at": "2026-12-04T18:49:23.414594+00:00",
-  "match_count": 7,
+  "updated_at": "2026-12-05T14:04:22.139654+00:00",
+  "match_count": 3,
   "matches": [
-    {
-      "horse": "Eleven Eighty Two",
-      "sire": "Ardad",
-      "dam": "Eyes That Dazzle",
-      "foaling_year": 2024,
-      "course": "Newcastle (AW)",
-      "off_time": "3:45",
-      "off_dt": "2026-12-04T15:45:00+00:00",
-      "region": "GB",
-      "race_name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (For Horses In Bands C/D) (GBB Race)",
-      "race_cat": "Novice",
-      "field_size": "5",
-      "sale": "Tatts Guineas",
-      "lot": "361",
-      "overall": "27.04",
-      "overall_rank": "53",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
-    {
-      "horse": "Montana Territory",
-      "sire": "Speaker's Corner",
-      "dam": "Syllable",
-      "foaling_year": 2024,
-      "course": "Dundalk (AW)",
-      "off_time": "5:30",
-      "off_dt": "2026-12-04T17:30:00+00:00",
-      "region": "IRE",
-      "race_name": "Irishinjuredjockeys.com Maiden",
-      "race_cat": "Maiden",
-      "field_size": "13",
-      "sale": "Arqana",
-      "lot": "134",
-      "overall": "25.85",
-      "overall_rank": "105",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
-    {
-      "horse": "On Just Terms",
-      "sire": "Justify",
-      "dam": "Elitiste",
-      "foaling_year": 2024,
-      "course": "Dundalk (AW)",
-      "off_time": "5:30",
-      "off_dt": "2026-12-04T17:30:00+00:00",
-      "region": "IRE",
-      "race_name": "Irishinjuredjockeys.com Maiden",
-      "race_cat": "Maiden",
-      "field_size": "13",
-      "sale": "Craven",
-      "lot": "179",
-      "overall": "4.26",
-      "overall_rank": "82",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
-    {
-      "horse": "Shadiya",
-      "sire": "Nando Parrado",
-      "dam": "Essonite",
-      "foaling_year": 2024,
-      "course": "Dundalk (AW)",
-      "off_time": "5:30",
-      "off_dt": "2026-12-04T17:30:00+00:00",
-      "region": "IRE",
-      "race_name": "Irishinjuredjockeys.com Maiden",
-      "race_cat": "Maiden",
-      "field_size": "13",
-      "sale": "Tatts Ireland",
-      "lot": "249",
-      "overall": "26.63",
-      "overall_rank": "212",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
     {
       "horse": "Espresso Breeze",
       "sire": "Caturra",
@@ -94,7 +18,7 @@
       "lot": "224",
       "overall": "26.96",
       "overall_rank": "191",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -113,7 +37,7 @@
       "lot": "119",
       "overall": "25.24",
       "overall_rank": "27",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -132,7 +56,7 @@
       "lot": "71",
       "overall": "26.12",
       "overall_rank": "166",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     }
   ]
