@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-07T23:40:16.719493+00:00",
-  "match_count": 10,
+  "updated_at": "2026-12-08T16:21:38.585305+00:00",
+  "match_count": 13,
   "matches": [
-    {
-      "horse": "Sovereigns High",
-      "sire": "Ten Sovereigns",
-      "dam": "High Gloss",
-      "foaling_year": 2024,
-      "course": "Wolverhampton (AW)",
-      "off_time": "5:00",
-      "off_dt": "2026-12-07T17:00:00+00:00",
-      "region": "GB",
-      "race_name": "AWC £1M Bonus Nursery Handicap",
-      "race_cat": "Nursery",
-      "field_size": "13",
-      "sale": "Goffs",
-      "lot": "154",
-      "overall": "25.21",
-      "overall_rank": "22",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
     {
       "horse": "Southbound Again",
       "sire": "Chachnak",
@@ -37,7 +18,7 @@
       "lot": "266",
       "overall": "27.60",
       "overall_rank": "105",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -51,12 +32,12 @@
       "region": "GB",
       "race_name": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
       "race_cat": "Novice",
-      "field_size": "9",
+      "field_size": "8",
       "sale": "Tatts Ireland",
       "lot": "50",
       "overall": "24.96",
       "overall_rank": "20",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -75,7 +56,7 @@
       "lot": "281",
       "overall": "26.87",
       "overall_rank": "37",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -94,7 +75,7 @@
       "lot": "46",
       "overall": "25.30",
       "overall_rank": "36",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -113,7 +94,7 @@
       "lot": "326",
       "overall": "26.86",
       "overall_rank": "33",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -132,7 +113,7 @@
       "lot": "34",
       "overall": "25.58",
       "overall_rank": "71",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -151,7 +132,7 @@
       "lot": "125",
       "overall": "4.31",
       "overall_rank": "10",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -170,7 +151,7 @@
       "lot": "236",
       "overall": "26.71",
       "overall_rank": "21",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -189,6 +170,82 @@
       "lot": "337",
       "overall": "28.22",
       "overall_rank": "145",
+      "day": "today",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Sonny Hayes",
+      "sire": "Blue Point",
+      "dam": "Jeeds Legacy",
+      "foaling_year": 2024,
+      "course": "Dundalk (AW)",
+      "off_time": "5:45",
+      "off_dt": "2026-12-09T17:45:00+00:00",
+      "region": "IRE",
+      "race_name": "Irishinjuredjockeys.com Nursery Handicap",
+      "race_cat": "Nursery",
+      "field_size": "14",
+      "sale": "Craven",
+      "lot": "24",
+      "overall": "4.34",
+      "overall_rank": "116",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Homesick",
+      "sire": "Cotai Glory",
+      "dam": "Sashimi",
+      "foaling_year": 2024,
+      "course": "Dundalk (AW)",
+      "off_time": "6:15",
+      "off_dt": "2026-12-09T18:15:00+00:00",
+      "region": "IRE",
+      "race_name": "Irish Stallion Farms EBF Maiden",
+      "race_cat": "Maiden",
+      "field_size": "14",
+      "sale": "Goffs",
+      "lot": "13",
+      "overall": "26.03",
+      "overall_rank": "134",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Sea The Sol",
+      "sire": "Sea The Moon",
+      "dam": "Gratefully",
+      "foaling_year": 2024,
+      "course": "Dundalk (AW)",
+      "off_time": "6:15",
+      "off_dt": "2026-12-09T18:15:00+00:00",
+      "region": "IRE",
+      "race_name": "Irish Stallion Farms EBF Maiden",
+      "race_cat": "Maiden",
+      "field_size": "14",
+      "sale": "Tatts Ireland",
+      "lot": "20",
+      "overall": "26.38",
+      "overall_rank": "191",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Saturn Star",
+      "sire": "Starspangledbanner",
+      "dam": "Sweet Affection",
+      "foaling_year": 2024,
+      "course": "Kempton (AW)",
+      "off_time": "6:30",
+      "off_dt": "2026-12-09T18:30:00+00:00",
+      "region": "GB",
+      "race_name": "Unibet Supports Safer Gambling EBF Novice Stakes (GBB/GBBPlus Race) (Div II)",
+      "race_cat": "Novice",
+      "field_size": "10",
+      "sale": "Craven",
+      "lot": "115",
+      "overall": "25.55",
+      "overall_rank": "35",
       "day": "tomorrow",
       "match_type": "sire+dam+year"
     }
