@@ -1,26 +1,7 @@
 {
-  "updated_at": "2026-12-11T21:45:41.204926+00:00",
-  "match_count": 9,
+  "updated_at": "2026-12-12T03:05:22.441136+00:00",
+  "match_count": 8,
   "matches": [
-    {
-      "horse": "Banner Babe",
-      "sire": "Starspangledbanner",
-      "dam": "Fairy Of The Night",
-      "foaling_year": 2024,
-      "course": "Southwell (AW)",
-      "off_time": "7:00",
-      "off_dt": "2026-12-11T19:00:00+00:00",
-      "region": "GB",
-      "race_name": "AWC Finals Day At Newcastle 26th March EBF Fillies' Novice Stakes (GBB Race)",
-      "race_cat": "Novice",
-      "field_size": "9",
-      "sale": "Arqana",
-      "lot": "1",
-      "overall": "25.95",
-      "overall_rank": "112",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
     {
       "horse": "Virtuous Star",
       "sire": "Starman",
@@ -37,7 +18,7 @@
       "lot": "136",
       "overall": "4.20",
       "overall_rank": "15",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -56,7 +37,7 @@
       "lot": "132",
       "overall": "4.31",
       "overall_rank": "44",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -75,7 +56,7 @@
       "lot": "221",
       "overall": "25.73",
       "overall_rank": "97",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -94,7 +75,7 @@
       "lot": "119",
       "overall": "25.24",
       "overall_rank": "27",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -113,7 +94,7 @@
       "lot": "209",
       "overall": "27.34",
       "overall_rank": "78",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -132,7 +113,7 @@
       "lot": "1",
       "overall": "4.25",
       "overall_rank": "58",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -151,7 +132,7 @@
       "lot": "234",
       "overall": "25.34",
       "overall_rank": "66",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -170,7 +151,7 @@
       "lot": "141",
       "overall": "",
       "overall_rank": "",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     }
   ]
