@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:41:04.931837+00:00",
+  "updated_at": "2026-12-16T15:51:25.840960+00:00",
   "match_count": 15,
   "matches": [
     {
@@ -136,25 +136,6 @@
       "match_type": "sire+dam+year"
     },
     {
-      "horse": "Larry Curly Moe",
-      "sire": "Practical Joke",
-      "dam": "My Little Munn",
-      "foaling_year": 2024,
-      "course": "Dundalk (AW)",
-      "off_time": "7:00",
-      "off_dt": "2026-12-16T19:00:00+00:00",
-      "region": "IRE",
-      "race_name": "BAR 1 Casino Slots Games & Live Casino Race",
-      "race_cat": "Other",
-      "field_size": "8",
-      "sale": "Arqana",
-      "lot": "66",
-      "overall": "",
-      "overall_rank": "",
-      "day": "today",
-      "match_type": "sire+dam+year"
-    },
-    {
       "horse": "Bull Market",
       "sire": "Blue Point",
       "dam": "Mooney Ridge",
@@ -165,7 +146,7 @@
       "region": "IRE",
       "race_name": "BAR 1 Casino Slots Games & Live Casino Race",
       "race_cat": "Other",
-      "field_size": "8",
+      "field_size": "7",
       "sale": "Tatts Ireland",
       "lot": "74",
       "overall": "25.25",
@@ -184,11 +165,30 @@
       "region": "IRE",
       "race_name": "BAR 1 Casino Slots Games & Live Casino Race",
       "race_cat": "Other",
-      "field_size": "8",
+      "field_size": "7",
       "sale": "Tatts Ireland",
       "lot": "249",
       "overall": "26.63",
       "overall_rank": "212",
+      "day": "today",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Larry Curly Moe",
+      "sire": "Practical Joke",
+      "dam": "My Little Munn",
+      "foaling_year": 2024,
+      "course": "Dundalk (AW)",
+      "off_time": "7:00",
+      "off_dt": "2026-12-16T19:00:00+00:00",
+      "region": "IRE",
+      "race_name": "BAR 1 Casino Slots Games & Live Casino Race",
+      "race_cat": "Other",
+      "field_size": "8",
+      "sale": "Arqana",
+      "lot": "66",
+      "overall": "",
+      "overall_rank": "",
       "day": "today",
       "match_type": "sire+dam+year"
     },
