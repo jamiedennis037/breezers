@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T07:25:23.213755+00:00",
-  "match_count": 10,
+  "updated_at": "2026-12-16T00:57:22.736539+00:00",
+  "match_count": 15,
   "matches": [
     {
       "horse": "Mystic Unicorn",
@@ -18,7 +18,7 @@
       "lot": "209",
       "overall": "27.34",
       "overall_rank": "78",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -37,7 +37,7 @@
       "lot": "226",
       "overall": "27.20",
       "overall_rank": "64",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -56,7 +56,7 @@
       "lot": "140",
       "overall": "4.26",
       "overall_rank": "57",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -75,7 +75,7 @@
       "lot": "168",
       "overall": "4.41",
       "overall_rank": "137",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -94,7 +94,7 @@
       "lot": "125",
       "overall": "25.83",
       "overall_rank": "138",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -113,7 +113,7 @@
       "lot": "98",
       "overall": "25.37",
       "overall_rank": "53",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -132,7 +132,7 @@
       "lot": "106",
       "overall": "26.18",
       "overall_rank": "98",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -151,7 +151,7 @@
       "lot": "66",
       "overall": "",
       "overall_rank": "",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -170,7 +170,7 @@
       "lot": "74",
       "overall": "25.25",
       "overall_rank": "55",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -189,6 +189,101 @@
       "lot": "249",
       "overall": "26.63",
       "overall_rank": "212",
+      "day": "today",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Ocean Rush",
+      "sire": "Muhaarar",
+      "dam": "Tide",
+      "foaling_year": 2024,
+      "course": "Lingfield (AW)",
+      "off_time": "12:10",
+      "off_dt": "2026-12-17T12:10:00+00:00",
+      "region": "GB",
+      "race_name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div II)",
+      "race_cat": "Novice",
+      "field_size": "10",
+      "sale": "Arqana",
+      "lot": "143",
+      "overall": "",
+      "overall_rank": "",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Parisian",
+      "sire": "Galiway",
+      "dam": "Ornelia Ruee",
+      "foaling_year": 2024,
+      "course": "Lingfield (AW)",
+      "off_time": "12:10",
+      "off_dt": "2026-12-17T12:10:00+00:00",
+      "region": "GB",
+      "race_name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div II)",
+      "race_cat": "Novice",
+      "field_size": "10",
+      "sale": "Tatts Guineas",
+      "lot": "228",
+      "overall": "27.62",
+      "overall_rank": "106",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Palms Oasis",
+      "sire": "Oasis Dream",
+      "dam": "Cirrus Minor",
+      "foaling_year": 2024,
+      "course": "Lingfield (AW)",
+      "off_time": "12:40",
+      "off_dt": "2026-12-17T12:40:00+00:00",
+      "region": "GB",
+      "race_name": "All-Weather Championship Nursery Handicap",
+      "race_cat": "Nursery",
+      "field_size": "7",
+      "sale": "Tatts Guineas",
+      "lot": "337",
+      "overall": "28.22",
+      "overall_rank": "145",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Son Of Vega",
+      "sire": "Lope De Vega",
+      "dam": "Suddenly",
+      "foaling_year": 2024,
+      "course": "Chelmsford (AW)",
+      "off_time": "6:00",
+      "off_dt": "2026-12-17T18:00:00+00:00",
+      "region": "GB",
+      "race_name": "AWC Season 14 Restricted Novice Stakes (Bands B, C And D) (GBB Race)",
+      "race_cat": "Novice",
+      "field_size": "10",
+      "sale": "Goffs",
+      "lot": "43",
+      "overall": "198.46",
+      "overall_rank": "202",
+      "day": "tomorrow",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Voyager One",
+      "sire": "Space Traveller",
+      "dam": "New Magic",
+      "foaling_year": 2024,
+      "course": "Chelmsford (AW)",
+      "off_time": "6:00",
+      "off_dt": "2026-12-17T18:00:00+00:00",
+      "region": "GB",
+      "race_name": "AWC Season 14 Restricted Novice Stakes (Bands B, C And D) (GBB Race)",
+      "race_cat": "Novice",
+      "field_size": "10",
+      "sale": "Tatts Guineas",
+      "lot": "223",
+      "overall": "27.45",
+      "overall_rank": "91",
       "day": "tomorrow",
       "match_type": "sire+dam+year"
     }
