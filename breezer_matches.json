@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T17:07:32.377459+00:00",
-  "match_count": 3,
+  "updated_at": "2026-12-26T11:29:53.518959+00:00",
+  "match_count": 4,
   "matches": [
     {
       "horse": "Ocean Traveller",
@@ -18,7 +18,7 @@
       "lot": "88",
       "overall": "26.28",
       "overall_rank": "183",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -37,7 +37,7 @@
       "lot": "106",
       "overall": "26.18",
       "overall_rank": "98",
-      "day": "tomorrow",
+      "day": "today",
       "match_type": "sire+dam+year"
     },
     {
@@ -56,6 +56,25 @@
       "lot": "156",
       "overall": "4.41",
       "overall_rank": "61",
+      "day": "today",
+      "match_type": "sire+dam+year"
+    },
+    {
+      "horse": "Rey De Vega",
+      "sire": "Lope De Vega",
+      "dam": "Terre",
+      "foaling_year": 2024,
+      "course": "Wolverhampton (AW)",
+      "off_time": "3:37",
+      "off_dt": "2026-12-27T15:37:00+00:00",
+      "region": "GB",
+      "race_name": "AWC Finals Day - Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+      "race_cat": "Novice",
+      "field_size": "11",
+      "sale": "Arqana",
+      "lot": "141",
+      "overall": "",
+      "overall_rank": "",
       "day": "tomorrow",
       "match_type": "sire+dam+year"
     }
